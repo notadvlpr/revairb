@@ -1,0 +1,17 @@
+{
+  "CmajorVersion": 1,
+  "ID": "com.revairb.spectralreverb",
+  "version": "1.0.0",
+  "name": "RevAirb",
+  "description": "Phase-Decorrelated Spectral Cloud & Scale-Quantized Shimmer Reverb",
+  "manufacturer": "Cmajor DSP",
+  "category": "effect",
+  "isInstrument": false,
+  "source": "RevAirb.cmajor",
+  "view": {
+    "src": "index.js",
+    "width": 780,
+    "height": 480,
+    "resizable": true
+  }
+}
